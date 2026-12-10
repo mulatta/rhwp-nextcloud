@@ -1,5 +1,8 @@
 # RHWP Studio for Nextcloud
 
+> [!IMPORTANT]
+> This repository is archived. The app moved to [mulatta/rhwp.nix](https://github.com/mulatta/rhwp.nix/tree/main/rhwp-nextcloud), where its VM tests run against the rhwp packages before they land. Use `inputs.rhwp.packages.${pkgs.system}.rhwp-nextcloud` from `github:mulatta/rhwp.nix` in place of this flake's `rhwp-viewer`. The Nextcloud app id stays `rhwpviewer`.
+
 Nextcloud 33–35 app for opening Hangul Word Processor documents (`.hwp` / `.hwpx`) from the Files app with RHWP Studio.
 
 The app packages RHWP Studio and the `rhwp` CLI with Nix, registers a Nextcloud Files action, and exposes authenticated AppFramework endpoints for document loading, SVG preview export, and save-back.
